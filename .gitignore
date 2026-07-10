@@ -1,0 +1,9 @@
+# File Encryptor
+*.class
+*.jar
+*.enc
+*.encrypted
+*.log
+target/
+.idea/
+*.iml
